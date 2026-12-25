@@ -1,0 +1,12 @@
+# Byggede zip-filer til Netlify (laves ud fra mapperne)
+*.zip
+
+# Gavekort-værktøjet holdes ude af det offentlige repo,
+# så ingen kan lave falske gavekort med gyldige koder.
+gavekort/gavekort-vaerktoej.html
+gavekort/eksempel-gavekort.pdf
+
+.DS_Store
+.env
+.env.*
+node_modules/

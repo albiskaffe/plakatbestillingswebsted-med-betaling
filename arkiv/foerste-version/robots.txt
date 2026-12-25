@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://albisposters.netlify.app/sitemap.xml
